@@ -1,0 +1,329 @@
+{
+ "genre": {
+  "slug": "pc",
+  "id": 100026,
+  "name": "パソコン・周辺機器"
+ },
+ "date": "2026-11-30",
+ "items": [
+  {
+   "rank": 1,
+   "code": "yamada-denki:10627580",
+   "name": "キヤノン PIXUSTS8830BK インクジェット複合機 TS8830 BLACK Windows Mac ChromeOS対応",
+   "price": 24800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4791676017%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000387/4791676017.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 5.0,
+   "review_count": 4
+  },
+  {
+   "rank": 2,
+   "code": "officetrust:10000181",
+   "name": "コピー用紙 A4 5000枚(500枚×10冊)ペーパーワン（PAPER ONE） 高白色 カーボンニュートラル プロデジ高品質 保存箱仕様 PEFC認証 用紙 OA用紙 印刷用紙 無地《商品到着後、レビュー書いて次回使えるクーポンプレゼント》『送料無料（一部地域除く）』",
+   "price": 3979,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1i99.ej4ef605.g00u1i99.ej4egeaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fofficetrust%2F014000%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/officetrust/cabinet/paper/paper01/014000_1n8.jpg?_ex=200x200",
+   "shop": "オフィストラスト",
+   "review_avg": 4.75,
+   "review_count": 4178
+  },
+  {
+   "rank": 3,
+   "code": "linksdirect:10003662",
+   "name": "【ブラックフライデーセール】TITAN ARMY 27インチ 量子ドット MiniLED HDR1400相当 4K@170Hz デュアルモード FHD@340Hz ゲーミングモニター P275MV MAX",
+   "price": 50256,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2vn9.ej4ef43f.g00s2vn9.ej4eg3ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flinksdirect%2F10002461%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/linksdirect/cabinet/pc/gaming/monitor/p275mv-max0.jpg?_ex=200x200",
+   "shop": "リンクスダイレクト",
+   "review_avg": 5.0,
+   "review_count": 1
+  },
+  {
+   "rank": 4,
+   "code": "biccamera:15085034",
+   "name": "NEC｜エヌイーシー Wi-Fiルーター 5764＋1376Mbps Aterm 7200D8BE PA-7200D8BE [Wi-Fi 7(be) /IPv6対応]",
+   "price": 41975,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ld9.ej4efedf.g00r7ld9.ej4eg587/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4550559358030%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/11522/00000013924347_a01.jpg?_ex=200x200",
+   "shop": "楽天ビック（ビックカメラ×楽天）",
+   "review_avg": 4.33,
+   "review_count": 9
+  },
+  {
+   "rank": 5,
+   "code": "digitalcon:10000246",
+   "name": "2026年最新モデル Windows11 Pro Office搭載 ノートパソコン 14インチ 新品 日本語キーボード メモリ 8GB SSD 128GB 256GB 512GB Webカメラ WiFi Bluetooth 選べるカラー 14型 薄型 軽量 初心者 学習向け PC ピンク シルバー ブルー",
+   "price": 29800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00ua7v9.ej4ef3d8.g00ua7v9.ej4eg6ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigitalcon%2F14q8r%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitalcon/cabinet/14q8r/imgrc0216255991.jpg?_ex=200x200",
+   "shop": "デジタルライフストア",
+   "review_avg": 4.4,
+   "review_count": 715
+  },
+  {
+   "rank": 6,
+   "code": "upc1114:10002905",
+   "name": "ポイント10倍｜レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFEBOOK A579 USB HDMI DVD再生 中古PC ノートPC 4コア 8スレッド 1.60Ghz",
+   "price": 29800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sx4o9.ej4ef390.g00sx4o9.ej4ege81/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/upc1114/cabinet/10717283/10717549/14311291/imgrc0124400504.jpg?_ex=200x200",
+   "shop": "中古パソコン　遼南商店",
+   "review_avg": 4.53,
+   "review_count": 5561
+  },
+  {
+   "rank": 7,
+   "code": "pixiogaming:10000116",
+   "name": "Pixio ゲーミングモニター 24インチ ホワイト PX249WAVE PX248WAVE 白 240hz pcモニター 120Hz 144Hz 165Hz 対応 モニター ピンク ブルー ベージュ フルHD IPS HDR ノングレア スピーカー内蔵 VESA 23.8インチ 液晶 ディスプレイ ピクシオ 公式 【最大5年保証】",
+   "price": 15800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8lt9.ej4efe09.g00u8lt9.ej4eg11a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpixiogaming%2Fpx248wave%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pixiogaming/cabinet/px248wave/px248wave.jpg?_ex=200x200",
+   "shop": "Pixio公式ストア",
+   "review_avg": 4.68,
+   "review_count": 422
+  },
+  {
+   "rank": 8,
+   "code": "yamada-denki:10619042",
+   "name": "NEC PA-WX5400T6 無線LANルータ Aterm Wi-Fi 6E(ax) IPv6対応",
+   "price": 22480,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4423848010%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000369/4423848010.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 4.93,
+   "review_count": 28
+  },
+  {
+   "rank": 9,
+   "code": "logicool:10000681",
+   "name": "ロジクール ワイヤレスマウス トラックボール ERGO M575SP 無線 静音 Bluetooth & Logi Bolt トラックボールマウス ワイヤレス マウス windows mac iPad M575SPGR M575SPOW 国内正規品 2年間無償保証",
+   "price": 5590,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tpxd9.ej4ef044.g00tpxd9.ej4eg7a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flogicool%2Fm575spgr%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/logicool/cabinet/prd/mice/m575spgr/m575spgr_n_r_.jpg?_ex=200x200",
+   "shop": "ロジクール 公式ストア",
+   "review_avg": 4.41,
+   "review_count": 92
+  },
+  {
+   "rank": 10,
+   "code": "rcmdse:16154599",
+   "name": "シュレッダー A4 家庭用 クロスカット 静音 ホッチキス カード可 6枚細断 コンパクト 電動 同時細断 事務 パーソナルシュレッダー simplus シンプラス SP-SRD01【送料無料】【メーカー1年保証】【レビュー報告でメンテナンスシート】",
+   "price": 3999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00ramc9.ej4ef6b2.g00ramc9.ej4eg5e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frcmdse%2Foa-4589668468804%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdse/cabinet/oa01/oa-4589668468804.jpg?_ex=200x200",
+   "shop": "リコメン堂生活館",
+   "review_avg": 4.32,
+   "review_count": 671
+  },
+  {
+   "rank": 11,
+   "code": "murauchi-dvd:134904130",
+   "name": "Titan Army タイタンアーミー 27型4K UHD 最大1400nits HDR対応ゲーミングモニター ブラック P275MV MAX 【期間限定大特価！】",
+   "price": 49800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1a09.ej4ef127.g00q1a09.ej4egb86/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmurauchi-dvd%2F4529327929017%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/murauchi-dvd/cabinet/m2/01160/4529327929017.jpg?_ex=200x200",
+   "shop": "エムスタ",
+   "review_avg": 0.0,
+   "review_count": 0
+  },
+  {
+   "rank": 12,
+   "code": "yamada-denki:10647319",
+   "name": "NEC PA-7200D8BE 無線LANルータ Aterm wi-fi 7対応 メッシュ中継機能搭載",
+   "price": 41976,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4424536015%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000428/4424536015.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 4.28,
+   "review_count": 18
+  },
+  {
+   "rank": 13,
+   "code": "directplus:10003507",
+   "name": "【クイズに答えて1万円OFFクーポン獲得！ ～1/31 9:59まで】【HP公式】ノートパソコン office選択可 新品 軽量 薄型 HP OmniBook 7 Aero 13-bg 13.3インチ Windows11 Copilot+PC AMD Ryzen AI5 340 16GB 512GB IPS 1年保証 転送不可 (型番: BF8H3PA/BF8H4PA)",
+   "price": 149900,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r4lk9.ej4ef3f2.g00r4lk9.ej4eg223/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdirectplus%2Fomnibook-713-bg-rai516%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/directplus/cabinet/note/omnibook-7-aero/ob7aero-ai516-s-p1.jpg?_ex=200x200",
+   "shop": "HP Directplus楽天市場店",
+   "review_avg": 4.77,
+   "review_count": 115
+  },
+  {
+   "rank": 14,
+   "code": "mscien:10000041",
+   "name": "＼期間限定！3,000円以上で200円クーポン発行中／SNS話題沸騰！【2025年上半期ランキング受賞】MSCIEN コンセント カバー 延長コード 1m 2m 3m 4m 5m 電源コード コンセントガード ほこりシャッター 壁に溶け込む 雷ガード 9個口 OAタップ安全 usb ベビーガード",
+   "price": 3080,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7089.ej4efe02.g00u7089.ej4eg75a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmscien%2Fyp09%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mscien/cabinet/08843682/10592738/20260424-141440.jpg?_ex=200x200",
+   "shop": "Mscien Direct Shop",
+   "review_avg": 4.42,
+   "review_count": 1158
+  },
+  {
+   "rank": 15,
+   "code": "yamada-denki:10677070",
+   "name": "NEC PA-19000T12BE 無線LANルータ Aterm IEEE802.11be対応 メッシュ中継機能搭載",
+   "price": 78302,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4425074011%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000503/4425074011.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 5.0,
+   "review_count": 3
+  },
+  {
+   "rank": 16,
+   "code": "cosmo-plaza:10000000",
+   "name": "バッファロー WiFi ルーター WSR-3000AX4P Wi-Fi6 無線LAN IPv6対応 BUFFALO 無線ルーター 最強 WiFi6 AirStation ワイファイ Wi-Fi 無線ラン 親機 WSR-3000AX4P/DBK テレワーク オンライン スマホ スマートフォン タブレット",
+   "price": 9980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00urrs9.ej4ef474.g00urrs9.ej4egca9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmo-plaza%2Fr-4981254070482%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cosmo-plaza/cabinet/main_1.jpg?_ex=200x200",
+   "shop": "CosmoPlaza",
+   "review_avg": 4.54,
+   "review_count": 135
+  },
+  {
+   "rank": 18,
+   "code": "case-by-case:10002065",
+   "name": "楽天1位P3倍【2本目半額】最新チップ 急速 PD 15-100w タイプc 充電 ケーブル iphone 急速 充電器 タイプcケーブル usb type-c ケーブル Lightning ライトニングケーブル usb-c 急速充電 コード 充電コード usbケーブル アイフォンケーブル usbc iPhone18 1m 2m 充電器iPhone",
+   "price": 1000,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rgnw9.ej4efab6.g00rgnw9.ej4eg3da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcase-by-case%2F1000%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/case-by-case/cabinet/08655288/10418282/10793930/imgrc0081848715.jpg?_ex=200x200",
+   "shop": "ケースbyケース",
+   "review_avg": 4.55,
+   "review_count": 15457
+  },
+  {
+   "rank": 19,
+   "code": "office-king:10001324",
+   "name": "【在庫あり平日即日発送】BUFFALO バッファローHD-EDS2U3-BE外付けHDD容量:2TBリテール品(正規製品)メーカー1年保証",
+   "price": 19900,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r01h9.ej4ef4ee.g00r01h9.ej4eg1c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foffice-king%2Fhd-eds2u3-be%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/office-king/cabinet/08002757/08832612/imgrc0098314242.jpg?_ex=200x200",
+   "shop": "オフィス王楽天市場店",
+   "review_avg": 4.73,
+   "review_count": 11
+  },
+  {
+   "rank": 20,
+   "code": "cloud-nine:10000109",
+   "name": "【即納】高評価★4.55 ＼楽天ランキング1位＆6冠受賞／正規品／ プリンター キャノン プリンター 複合機 コピー機 WiFi接続 簡単設定 セットアップ用純正インク付属 プリント 印刷 コピー スキャン スマホ対応 プリンター 家庭用 コピー機 コンパクト プリンタ TS3730",
+   "price": 12580,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvyo9.ej4efc92.g00tvyo9.ej4eg0d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcloud-nine%2F2593-000164%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cloud-nine/cabinet/13851896/imgrc0119447744.jpg?_ex=200x200",
+   "shop": "CLOUD NINE",
+   "review_avg": 4.55,
+   "review_count": 2915
+  },
+  {
+   "rank": 21,
+   "code": "starfocus:10002405",
+   "name": "【128GB microSDカード付き SanDisk サンディスク 正規品】SDカードリーダー セット マイクロSD iPhone18 対応 Android iPad Type-C Lightning USB 写真 動画 バックアップ データ移行 保存 アプリ不要 ドラレコ 2TB対応 日本語取説付 1年保証 スターフォーカス 楽天年間1位",
+   "price": 8980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00ruz09.ej4ef0e1.g00ruz09.ej4egc4f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstarfocus%2Fs-ifd-m32-%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/starfocus/cabinet/sm/rakuten_sale/ifd-m128/001_ifd-m128.jpg?_ex=200x200",
+   "shop": "スマホメモリ専門スターフォーカス",
+   "review_avg": 4.46,
+   "review_count": 2152
+  },
+  {
+   "rank": 22,
+   "code": "steelseries-official:10000163",
+   "name": "【5/15発売】　【 SteelSeries ゲーミング ヘッドセット Arctis Nova Pro Omni 予備バッテリー付き 】 ワイヤレス switch pc ps5 ps4 XBOX スティールシリーズ 無線 Bluetooth 国内正規品 マイク オムニプレイ ノイズキャンセリング 30時間 充電式 予備バッテリー付き",
+   "price": 51581,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00urj89.ej4eff0f.g00urj89.ej4eg69e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsteelseries-official%2F5707119064866%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/steelseries-official/cabinet/bnr/5707119064866_t.jpg?_ex=200x200",
+   "shop": "SteelSeries公式楽天市場店",
+   "review_avg": 0.0,
+   "review_count": 0
+  },
+  {
+   "rank": 23,
+   "code": "sunivision:10000209",
+   "name": "【最大600円OFFクーポン】【国産IC搭載（東芝9T25）】USBメモリ 2in1 USB3.0 USB-C lightningアダプタ セット iphone 32GB/64GB/128GB/256GB Windows アンドロイド 容量不足 外付けメモリ 360°回転 データ転送 バックアップ 送料無料",
+   "price": 1960,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1wd9.ej4efa90.g00u1wd9.ej4eg422/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunivision%2F2in1usb%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sunivision/cabinet/2026/new_2in1usb_r1.jpg?_ex=200x200",
+   "shop": "MSL FORCE公式楽天市場店",
+   "review_avg": 4.51,
+   "review_count": 2945
+  },
+  {
+   "rank": 24,
+   "code": "officetrust:10000209",
+   "name": "『最安挑戦』コピー用紙 A4 2500枚(500枚×5冊)ペーパーワン（PAPER ONE） 高白色 カーボンニュートラル プロデジ高品質 保存箱仕様 PEFC認証《商品到着後、レビュー書いて次回使えるクーポンプレゼント》『送料無料（一部地域除く）』",
+   "price": 2198,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1i99.ej4ef605.g00u1i99.ej4egeaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fofficetrust%2F014001%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/officetrust/cabinet/paper/paper01/014001_1n2.jpg?_ex=200x200",
+   "shop": "オフィストラスト",
+   "review_avg": 4.7,
+   "review_count": 976
+  },
+  {
+   "rank": 25,
+   "code": "etre:10026945",
+   "name": "バッファロー HD-NRLDシリーズ 2TB/4TB/6TB/8TB [USB3.1/USB3.0/USB2.0 外付けハードディスク 外付けHDD PC用＆TV録画用 静音＆防振＆放熱設計 日本製]",
+   "price": 24800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pztm9.ej4ef1b9.g00pztm9.ej4eg428/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fetre%2F1180435%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/etre/cabinet/itemimage35/imgrc0101269078.jpg?_ex=200x200",
+   "shop": "イートレンド楽天市場店",
+   "review_avg": 4.5,
+   "review_count": 1567
+  },
+  {
+   "rank": 26,
+   "code": "yamada-denki:10579477",
+   "name": "NEC PA-WX4200D5 無線LANルータ Aterm PAWX4200D5",
+   "price": 22635,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4422763017%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000251/4422763017.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 4.2,
+   "review_count": 10
+  },
+  {
+   "rank": 27,
+   "code": "pixiogaming:10000125",
+   "name": "Pixio ゲーミングモニター 27インチ WQHD ホワイト 180hz PX278WAVE 白 Fast IPSパネル ブルー ピンク ゲーム モニター HDR 新品 1ms 非光沢 ブルーライト軽減 VESA 壁掛け pcモニター 液晶 ディスプレイ テレワーク ピクシオ 公式 【最大5年保証付き】",
+   "price": 22800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8lt9.ej4efe09.g00u8lt9.ej4eg11a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpixiogaming%2Fpx278wave%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pixiogaming/cabinet/px278wave/px278wave.jpg?_ex=200x200",
+   "shop": "Pixio公式ストア",
+   "review_avg": 4.61,
+   "review_count": 146
+  },
+  {
+   "rank": 28,
+   "code": "biccamera:15305265",
+   "name": "NEC｜エヌイーシー Wi-Fiルーター 2402＋574Mbps Aterm PA3000D4AX [Wi-Fi 6(ax) /IPv6対応]",
+   "price": 21480,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ld9.ej4efedf.g00r7ld9.ej4eg587/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4991515300241%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/14759/00000014528904_a01.jpg?_ex=200x200",
+   "shop": "楽天ビック（ビックカメラ×楽天）",
+   "review_avg": 4.32,
+   "review_count": 22
+  },
+  {
+   "rank": 29,
+   "code": "yamada-denki:10154411",
+   "name": "インク ブラザー 純正 カートリッジ LC3111-4PK インクカートリッジ お徳用4色パック インク",
+   "price": 4602,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jp9.ej4ef27a.g00t3jp9.ej4eg962/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F4197479014%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000065/4197479014.jpg?_ex=200x200",
+   "shop": "ヤマダ電機　楽天市場店",
+   "review_avg": 4.59,
+   "review_count": 652
+  },
+  {
+   "rank": 30,
+   "code": "hiranaoblog1128:10000004",
+   "name": "トレンドマイクロ 　ウイルスバスター トータルセキュリティ 通常版　スタンダード 3年版",
+   "price": 12850,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhic9.ej4ef27e.g00uhic9.ej4egf11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhiranaoblog1128%2Fx0012k3fwr%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hiranaoblog1128/cabinet/compass1789096325.jpg?_ex=200x200",
+   "shop": "月光堂",
+   "review_avg": 4.59,
+   "review_count": 180
+  }
+ ]
+}
