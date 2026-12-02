@@ -1,0 +1,340 @@
+{
+ "genre": {
+  "slug": "food",
+  "id": 100227,
+  "name": "食品"
+ },
+ "date": "2026-12-03",
+ "items": [
+  {
+   "rank": 1,
+   "code": "kanidokoro:10001780",
+   "name": "【3,000P当たる★20人に1人】福袋おせち 元祖 冷蔵 1.48万円以上確定、4-3人前以上保証 70万円や17万円を含む56種から1種をお届け 送料無料 売切御免 予約 お節料理【送料無料】2027年 お正月 お節料理 予約 冷蔵おせち お節 御節※年内に必ず到着【12/1 23:59迄】",
+   "price": 12345,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0t9.ej4ef351.g00rf0t9.ej4egf2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F428%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/428/428_r_26thum_1125_3.jpg?_ex=200x200",
+   "shop": "海鮮かに処",
+   "review_avg": 4.42,
+   "review_count": 51965
+  },
+  {
+   "rank": 2,
+   "code": "kouragumi:10000367",
+   "name": "今夜23:59までP3倍！値上げ前に！【年末早得】3箱で1箱タダ★5,400円OFFクーポンで総重量2.4kg送料無料10,800円！楽天年間ランキング5年連続1位！お刺身OK！カット生ずわい蟹600g/総重量800g かにカニ ズワイガニ ギフト お歳暮 【P】 生ズワイガニ セット",
+   "price": 5400,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0127249456.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.36,
+   "review_count": 22079
+  },
+  {
+   "rank": 3,
+   "code": "masuyone:10000016",
+   "name": "本日23:59までP5倍！間もなく値上げ★その前に！早割6000円OFFクーポンで8960円〜送料無料＼2025年一番売れたカニ／選べる カニ 福袋 最大3kg！メガ盛元祖カット済生本ずわい蟹 生棒ポーション カニ足3kg カニ刺し むき身 ズワイガニ カニしゃぶ お歳暮 ギフト",
+   "price": 14960,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pmn59.ej4ef238.g00pmn59.ej4ega28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasuyone%2F130007%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/masuyone/cabinet/event/kago/kago2026.jpg?_ex=200x200",
+   "shop": "越前かに問屋「ますよね」",
+   "review_avg": 4.32,
+   "review_count": 46843
+  },
+  {
+   "rank": 4,
+   "code": "kouragumi:10001520",
+   "name": "相場高騰★値上げ前に！お試し送料無料2,490円～ 骨取りサバ切身 1kg 無塩or有塩が選べる♪骨とり 骨なし 鯖 さば 冷凍食品 お中元 ギフト 【P】",
+   "price": 2490,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F201175%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997850.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.51,
+   "review_count": 20865
+  },
+  {
+   "rank": 5,
+   "code": "yama-oatmeal-institute:10000024",
+   "name": "「楽天モバイル利用者限定！最大3,000円OFFクーポン配布中！」「2026年 楽天年間ランキング1位」 令和8年産 70％以上使用 国産 ブレンド米 極味精米 5kg 10kg 20kg (こめ お米 米 白米 全国 送料無料 （北海道 沖縄 離島含む) 安い 生活応援米 10キロ 5キロ ) 山川食糧",
+   "price": 2280,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhmz9.ej4ef868.g00uhmz9.ej4eg2d8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyama-oatmeal-institute%2Fkiwamiseimai10%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yama-oatmeal-institute/cabinet/13044696/321212102.jpg?_ex=200x200",
+   "shop": "山川食糧オートミール研究所",
+   "review_avg": 4.48,
+   "review_count": 6808
+  },
+  {
+   "rank": 6,
+   "code": "sfd-ymt:10000345",
+   "name": "＼早割特価／【楽天総合1位】特大タラバ蟹1kg 2kg 3kg 5kg 独自のワンフローズン 超特大プレミアムサイズ3kg/5kg 年末配送の追加料金なし カニ タラバガニ たらば かに たらば蟹 たらばかに 贈答 ギフト 母の日 父の日 お中元 敬老の日 お歳暮 年末年始 お年賀 新年 祝い",
+   "price": 10800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qaoz9.ej4ef4fd.g00qaoz9.ej4ege1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsfd-ymt%2F869808%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sfd-ymt/cabinet/00661828/2023bt-sku-first_lg.jpg?_ex=200x200",
+   "shop": "海の幸なのにYAMATO",
+   "review_avg": 4.24,
+   "review_count": 24423
+  },
+  {
+   "rank": 7,
+   "code": "buono-buono:10001170",
+   "name": "お歳暮 ギフト ラーメン 【北海道 札幌熟成.ラーメン お歳暮 ギフト5食セット.】 食べ比べ セット 北海道ラーメン 生ラーメン 詰め合わせ 贈り物 送料無料 お取り寄せグルメ 母の日 父の日 御中元 お歳暮 ギフト 敬老の日 御歳暮 誕生日 プレゼント 内祝い お返し 【J】",
+   "price": 1980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r39v9.ej4ef25f.g00r39v9.ej4egf7c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2F10000900new-gift%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/rahmen/imgrc0074739614.jpg?_ex=200x200",
+   "shop": "北海道産直グルメ　ぼーの",
+   "review_avg": 3.79,
+   "review_count": 48
+  },
+  {
+   "rank": 8,
+   "code": "sorekani:10000055",
+   "name": "＼楽天モバイル限定クーポンで5,780円〜／【 プレミアム ズワイガニ 太脚棒肉のみ100% 500g〜1.5kg 】 カニ フルポーション ポーション 刺身OK 本ズワイガニ ずわいがに 蟹しゃぶ カニ 蟹 かに むき身 刺身 生食用 それカニ お歳暮 生食可",
+   "price": 5980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u36z9.ej4ef0f0.g00u36z9.ej4eg20b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsorekani%2Fitem-04-3%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sorekani/cabinet/sale/261201/rmbpatch1.jpg?_ex=200x200",
+   "shop": "それでもカニを喰らう。",
+   "review_avg": 4.51,
+   "review_count": 961
+  },
+  {
+   "rank": 9,
+   "code": "maruka-foods:10000233",
+   "name": "【SSよりお得35%offクーポン】 国産純粋はちみつ1000g [瓶] 1kg 国産はちみつ 日本製 はちみつ ハチミツ ハニー HONEY 蜂蜜 国産蜂蜜 国産ハチミツ 送料無料 非加熱『楽天グルメ大賞5度受賞(2025年)(2024年)(2023年)(2018年)(2016年)』",
+   "price": 3780,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rwqz9.ej4ef8a7.g00rwqz9.ej4eg923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruka-foods%2Fdomestic1000%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/maruka-foods/cabinet/honey/domestic/domestic1000g_2025.jpg?_ex=200x200",
+   "shop": "はちみつの恵",
+   "review_avg": 4.64,
+   "review_count": 6303
+  },
+  {
+   "rank": 10,
+   "code": "kouragumi:10001552",
+   "name": "相場高騰★値上げ前に！お試し送料無料2,990円～【骨ありのみ12/6以降発送】【骨取りのみ12/7以降発送】「有塩or無塩」「骨ありor骨なし」が選べる！⇒脂のり抜群の銀鮭 切り身 業務用 1kg お試し お中元 ギフト プレゼント 【P】",
+   "price": 2990,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F210069%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997933.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.64,
+   "review_count": 5946
+  },
+  {
+   "rank": 11,
+   "code": "kanidokoro:10002273",
+   "name": "【3,000P当たる★20人に1人】クーポン有ッ★【かに福袋】最大13,600円以上お得♪ 生・ボイル・タラバガニから選べるカニしゃぶ 剥き身 生ずわい蟹 ボイルかに 抽選 ガチャ くじ引き【12/5 23:59迄エントリーで】",
+   "price": 8888,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0t9.ej4ef351.g00rf0t9.ej4egf2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F628%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/628/628_r-thum_261124.jpg?_ex=200x200",
+   "shop": "海鮮かに処",
+   "review_avg": 4.37,
+   "review_count": 26257
+  },
+  {
+   "rank": 12,
+   "code": "irisplaza-r:10170526",
+   "name": "【令和8年産100％使用】白米 無洗米 和の輝き ブレンド米 10kg (5kg×2袋) 15kg (5kg×3袋) 密封新鮮パック 脱酸素剤入り 米 お米 国産 10キロ 15キロ 低温製法米 送料無料 アイリスオーヤマ",
+   "price": 4980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zt9.ej4efb71.g00t3zt9.ej4eg3c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F113800%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13743939/113800_00.jpg?_ex=200x200",
+   "shop": "アイリスオーヤマ公式 楽天市場店",
+   "review_avg": 4.72,
+   "review_count": 9910
+  },
+  {
+   "rank": 13,
+   "code": "inageya320:10014251",
+   "name": "【5,500円→3,240円 +エントリーでP5倍 】 【41%OFF SALE】 お歳暮 早割 クーポン 冬ギフト ハム ミートローフ ウインナー 日本ハム 本格派ギフト NH-521 離島不可 御歳暮 歳暮 2026 送料無料 冬 贈答用 詰め合わせ お取り寄せ お歳暮ギフト 人気 高級 上司 友人 親戚 家族",
+   "price": 3240,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sx1c9.ej4efc2d.g00sx1c9.ej4ege48/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F32018%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/inageya320/cabinet/26winter_item/p5_haya/32018_p5_haya.jpg?_ex=200x200",
+   "shop": "いなげや楽天市場店",
+   "review_avg": 4.21,
+   "review_count": 514
+  },
+  {
+   "rank": 14,
+   "code": "kouragumi:10000441",
+   "name": "値上げ前に！送料無料11,999円～メガ盛り3kgボイルずわいがに足（約14肩）※大型サイズ総重量2.5kg（約8肩）も選択可能※若干の足折れあり カニ かに お歳暮 ギフト プレゼント【P】",
+   "price": 11999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100075%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0116693134.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.1,
+   "review_count": 4989
+  },
+  {
+   "rank": 15,
+   "code": "2-itamae:10000394",
+   "name": "【エントリーでポイント10倍】おせち 完売間近 2027 予約『板前魂の花籠』おせち 和洋風 和風 洋風 3段重［34品 3人前 お節］新春 豪華 毎年完売 おせち料理［おせち 送料無料］2026 お正月 御節料理 冷凍 12/27までのご注文で年内お届け可能",
+   "price": 9780,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlvo9.ej4ef2ff.g00qlvo9.ej4eg30d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F2-itamae%2Fsandannp%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/2-itamae/img/2027/item/131300-thmb_rakuten.jpg?_ex=200x200",
+   "shop": "板前魂 おせち",
+   "review_avg": 4.3,
+   "review_count": 14389
+  },
+  {
+   "rank": 16,
+   "code": "jcrops:10008581",
+   "name": "ポイント5倍！12/1(火)23：59まで 8年産米100％使用 きらっとごはん 白米 長期保存米 無洗米 玄米 送料無料 5kg 10kg 15kg 20kg 30kg 60kg 120kg 米 お米 白米 無洗米 玄米 コメ こめ 白米 5kg 白米 10kg 白米 15kg 白米 20kg 白米 30kg",
+   "price": 2399,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00plxi9.ej4ef8ea.g00plxi9.ej4eg7f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/14-ra.jpg?_ex=200x200",
+   "shop": "会津CROPS米直販・楽天市場店",
+   "review_avg": 4.79,
+   "review_count": 9450
+  },
+  {
+   "rank": 17,
+   "code": "kouragumi:10000207",
+   "name": "値上げ前に★赤字覚悟のお試し送料無料4,999円！北海道産の【訳あり】割れ/不揃い/小サイズ【着日指定不可★即日発送】 生ほたて貝柱どっさり1kg 帆立 ホタテ ほたて【P】",
+   "price": 4999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F200240%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997855.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.55,
+   "review_count": 15245
+  },
+  {
+   "rank": 18,
+   "code": "kumamoto-food:10003339",
+   "name": "【先着クーポンで10kg⇒4580円】無洗米選べる ヒノヒカリ 熊本県産 米 ブレンド米 も選べる 令和8年産75％以上使用 無洗米 白米 5kg 10kg 20kg 40kg 銘柄米 コシヒカリ 森のくまさん お米 国産 送料無料 防災 備蓄 お買い物マラソン ≪配送予定に記載の日程でお届け≫",
+   "price": 2270,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qovc9.ej4efd24.g00qovc9.ej4eg42b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkumamoto-food%2F10003339%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kumamoto-food/cabinet/00954548/kome/furusatomusen/r_hino001_11.jpg?_ex=200x200",
+   "shop": "【　くまもと風土　】",
+   "review_avg": 4.41,
+   "review_count": 960
+  },
+  {
+   "rank": 19,
+   "code": "1129saisonb:10000102",
+   "name": "【通算9年楽天グルメ大賞】最高級 黒毛和牛 A5等級 霜降り クラシタロース スライス 500g〜1.5kg【 お歳暮 送料無料 御歳暮 冬ギフト 肉 牛肉 お肉 肉 すき焼き 高級和牛 セゾンブシェ 和牛 しゃぶしゃぶ 肩ロース ギフト 内祝い 誕生日 お取り寄せグルメ 】",
+   "price": 4980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r1259.ej4efb46.g00r1259.ej4ege49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1129saisonb%2Fa5k0004%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/1129saisonb/cabinet/html/a5k0004/09542149/a5k0004-01.jpg?_ex=200x200",
+   "shop": "高級和牛専門店　セゾンブシェ",
+   "review_avg": 4.65,
+   "review_count": 5328
+  },
+  {
+   "rank": 20,
+   "code": "fuchigami:10000074",
+   "name": "【在庫限り！楽天会員限定！モバイルクーポン利用で2000円OFF！】 新米 米 27kg 令和8年 熊本県産 ヒノヒカリ ひのひかり 米 27kg 送料無料 白米 27kg 送料無料 米 27kg 送料無料 無洗米 お米27キロ こめたつ 備蓄用 非常用 精米後 27kg",
+   "price": 13480,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxar9.ej4ef471.g00rxar9.ej4eg335/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuchigami%2F10000074%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/rakurip/mobile/hino_moble_27.jpg?_ex=200x200",
+   "shop": "こめたつ",
+   "review_avg": 4.58,
+   "review_count": 1316
+  },
+  {
+   "rank": 21,
+   "code": "morigen:10000010",
+   "name": "【最大で10万ポイント当たる】かに ポーション 500g 1kg ずわい蟹 ポーション ズワイガニ ポーション 太脚100% プレミアム フルポーション 生ズワイガニ 刺身用 生食用 カニ むき身 かにしゃぶ お歳暮 ギフト",
+   "price": 5880,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r90m9.ej4efcac.g00r90m9.ej4eg1a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorigen%2Fzuwai-02%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/morigen/cabinet/rakuup/rakuup1/r2462_1127_0007.jpg?_ex=200x200",
+   "shop": "食の達人森源商店",
+   "review_avg": 4.51,
+   "review_count": 4907
+  },
+  {
+   "rank": 22,
+   "code": "irisplaza-r:10000903",
+   "name": "＼1パック111円！／パックご飯 180g ×40食 レトルトご飯 パックごはん 備蓄用 アイリスオーヤマ 米 お米 ひとり暮らし 非常食 防災 仕送り ご飯 低温製法米 低温製法米のおいしいごはん",
+   "price": 4440,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zt9.ej4efb71.g00t3zt9.ej4eg3c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F1901913%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/12351902/imgrc0123303071.jpg?_ex=200x200",
+   "shop": "アイリスオーヤマ公式 楽天市場店",
+   "review_avg": 4.6,
+   "review_count": 1538
+  },
+  {
+   "rank": 23,
+   "code": "kyunan:10000248",
+   "name": "＼レビュー82,000件突破／ 国産 雑穀米「三十雑穀」タマチャンショップの30雑穀米 1000円ポッキリ 送料無料 1日30品目の栄養を実現 もち麦 国産 大麦 丁寧な暮らし タマチャンショップ 酵素玄米 食物繊維 タンパク質 国産100%",
+   "price": 777,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pwf89.ej4ef031.g00pwf89.ej4eg72d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F20grain%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kyunan/cabinet/zakkokuspecial/sannjyukokumai/imgrc0098196195.jpg?_ex=200x200",
+   "shop": "タマチャンショップ",
+   "review_avg": 4.5,
+   "review_count": 83163
+  },
+  {
+   "rank": 24,
+   "code": "katumeshitei:10000059",
+   "name": "お歳暮 ギフト【霜降り特上ローススライス】A5限定 黒毛和牛 すき焼き肉 最高ランク サーロイン リブロース500g 1kg 1.5kg お歳暮 御歳暮 お肉ギフト 牛肉 すきやき 御中元 お中元 お年賀 贈り物 しゃぶしゃぶ 肉 誕生日 プレゼント お祝い 内祝い",
+   "price": 6980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tjpc9.ej4ef3da.g00tjpc9.ej4eg930/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/katumeshitei/cabinet/gyu/10000059tum.jpg?_ex=200x200",
+   "shop": "良肉問屋",
+   "review_avg": 4.77,
+   "review_count": 3004
+  },
+  {
+   "rank": 25,
+   "code": "jcrops:10000347",
+   "name": "ポイント5倍！12/1(火)23：59まで【新米】令和8年産 福島県産コシヒカリ 白米 送料無料 5kg 10kg 20kg 30kg 米 お米 白米 コメ こめ 白米 5kg 白米 10kg 白米 20kg 白米 30kg",
+   "price": 3099,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00plxi9.ej4ef8ea.g00plxi9.ej4eg7f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F677723%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/1-ra.jpg?_ex=200x200",
+   "shop": "会津CROPS米直販・楽天市場店",
+   "review_avg": 4.71,
+   "review_count": 39799
+  },
+  {
+   "rank": 26,
+   "code": "kanidokoro:10001911",
+   "name": "【3,000P当たる★20人に1人】お正月 2027年 お節料理 盛付済み 冷蔵 | 6寸三段 和風おせち 35品目 約3人前 東京「銀座 田中屋」監修おせち 彩幸 【冷蔵おせち お節 御節】※年内に必ず到着【12/5 23:59迄エントリーで】",
+   "price": 8888,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0t9.ej4ef351.g00rf0t9.ej4egf2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F702%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/702/702_r-26thum_8888.jpg?_ex=200x200",
+   "shop": "海鮮かに処",
+   "review_avg": 4.54,
+   "review_count": 1439
+  },
+  {
+   "rank": 27,
+   "code": "jcrops:10001511",
+   "name": "ポイント5倍！12/1(火)23：59まで【新米】令和8年産 福島県産ひとめぼれ 白米 送料無料 5kg 10kg 20kg 30kg 米 お米 白米 コメ こめ 白米 5kg 白米 10kg 白米 20kg 白米 30kg",
+   "price": 2999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00plxi9.ej4ef8ea.g00plxi9.ej4eg7f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F10001511%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/2-ra-1.jpg?_ex=200x200",
+   "shop": "会津CROPS米直販・楽天市場店",
+   "review_avg": 4.75,
+   "review_count": 21980
+  },
+  {
+   "rank": 28,
+   "code": "kouragumi:10000855",
+   "name": "お試し送料無料2,999円！背ワタ無し♪希少な特大むきえび1kg（解凍後800g） お中元 ギフト プレゼント 【P】",
+   "price": 2999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F200109%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997849.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.69,
+   "review_count": 8312
+  },
+  {
+   "rank": 29,
+   "code": "omosan:10000332",
+   "name": "おせち 2027 予約 冷蔵 千賀屋謹製 おもてなし 和風 8.5寸 3段重 全58品 4人前～5人前 千賀屋 送料無料 お節 御節 おせち料理 2026 お正月 御節料理 三段重",
+   "price": 16980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5rk9.ej4efdd9.g00q5rk9.ej4egc74/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomosan%2F7006%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/omosan/cabinet/13529750/13808509/omotenashi.jpg?_ex=200x200",
+   "shop": "おもてなし参道",
+   "review_avg": 4.42,
+   "review_count": 3799
+  },
+  {
+   "rank": 30,
+   "code": "hisamatsu:10000014",
+   "name": "おせち 早割 博多久松 2027 4〜5人前 おせち料理 おせちランキング 累計313週以上1位達成和洋折衷本格料亭おせち『博多』≪3段重・おせち全50品・4〜5人前≫【送料無料】特典 4人前 5人前 年内到着 ※年内到着は12/28(月)11:59注文分まで",
+   "price": 16500,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pv1y9.ej4ef9b4.g00pv1y9.ej4eg75c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2009hakata%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hisamatsu/cabinet/osechi2027/hakata/hakata_00_r_haya.jpg?_ex=200x200",
+   "shop": "博多久松",
+   "review_avg": 4.45,
+   "review_count": 22994
+  }
+ ]
+}
