@@ -3,6 +3,7 @@ name: daily-update
 on:
   schedule:
     - cron: "30 21 * * *"   # 毎朝 6:30 (日本時間)
+    - cron: "15 3 * * *"    # 予備 12:15 (日本時間)。朝の実行が遅延・失敗した日の取りこぼしを防ぐ
   workflow_dispatch:
 
 permissions:
@@ -35,7 +36,11 @@ jobs:
       - name: Fetch ranking
         id: fetch
         run: |
-          if [ -n "$RAKUTEN_APP_ID" ]; then python bot/generate.py fetch; else python bot/generate.py fetch --sample; fi
+          today=data/$(TZ=Asia/Tokyo date +%F)
+          n=$(python -c "import json;print(len(json.load(open('bot/genres.json'))))")
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(ls $today 2>/dev/null | wc -l)" -ge "$n" ]; then
+            echo "今日のデータは取得済み。再公開のみ行います"
+          elif [ -n "$RAKUTEN_APP_ID" ]; then python bot/generate.py fetch; else python bot/generate.py fetch --sample; fi
       - name: Commit data
         if: env.RAKUTEN_APP_ID != ''
         run: |
@@ -51,6 +56,13 @@ jobs:
         with:
           path: _site
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub側の一時障害で失敗することがあるので1回だけ再試行
+      - name: Wait before retry
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - name: Retry deploy
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # ---- 稼働監視: 失敗したらIssueを立てて通知、成功したら自動で閉じる ----
