@@ -1,0 +1,340 @@
+{
+ "genre": {
+  "slug": "sweets",
+  "id": 551167,
+  "name": "スイーツ・お菓子"
+ },
+ "date": "2026-12-06",
+ "items": [
+  {
+   "rank": 1,
+   "code": "lindt-chocolate:10002074",
+   "name": "【送料込】リンツ ホリデーラッキーバッグ 2026 5,480円",
+   "price": 5480,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjg9.ej4efe06.g00sjjg9.ej4egb39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9701507%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702572-4_2.jpg?_ex=200x200",
+   "shop": "リンツ チョコレート 楽天市場店",
+   "review_avg": 4.56,
+   "review_count": 82
+  },
+  {
+   "rank": 2,
+   "code": "cerestshop:10011151",
+   "name": "リンツ リンドール 9種50粒 アソート 超大容量セット！ オリジナルセット 個包装 詰め合わせ 625g【送料無料】 [メール便］[並行輸入品]［予約販売：12月5日～12日の間に出荷］[L][ch93]",
+   "price": 2980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sl9e9.ej4ef19f.g00sl9e9.ej4eg1e3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/44160-1b.jpg?_ex=200x200",
+   "shop": "セレスト（cerest）",
+   "review_avg": 0.0,
+   "review_count": 0
+  },
+  {
+   "rank": 3,
+   "code": "imokuniya:10000012",
+   "name": "【タイムセール 25%OFF 12/5 11:59まで】芋國屋 干し芋 訳あり 1kg 国産 無添加 紅はるか 干しいも 切り落とし ダイエット おやつ お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 茨城県産 N1",
+   "price": 2243,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tzq19.ej4efdca.g00tzq19.ej4eg606/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimokuniya%2F10000012%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/tbne3/tbne3_n1b.jpg?_ex=200x200",
+   "shop": "芋國屋",
+   "review_avg": 4.56,
+   "review_count": 38041
+  },
+  {
+   "rank": 4,
+   "code": "suzuyaebisudo:10000425",
+   "name": "リンツ リンドール 訳あり 60粒 賞味期限間近 選べる4タイプ 8種アソート ミルク ダークミント ピスタチオ Lindt LINDOR チョコ クール便",
+   "price": 3600,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tx9a9.ej4ef174.g00tx9a9.ej4egad6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzuyaebisudo%2Fr-lindor-48-gsp%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/suzuyaebisudo/cabinet/product/item03/lindor26-60b_p3n.jpg?_ex=200x200",
+   "shop": "すずや恵比寿堂",
+   "review_avg": 4.48,
+   "review_count": 4016
+  },
+  {
+   "rank": 5,
+   "code": "lindt-chocolate:10002089",
+   "name": "【送料込】リンツ ホリデーラッキーバッグ 2026 15,000円",
+   "price": 15000,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjg9.ej4efe06.g00sjjg9.ej4egb39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9701509%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702572-4_2.jpg?_ex=200x200",
+   "shop": "リンツ チョコレート 楽天市場店",
+   "review_avg": 4.88,
+   "review_count": 26
+  },
+  {
+   "rank": 6,
+   "code": "vanilla:10003812",
+   "name": "【43％OFF】ショーコラ大感謝セット（送料無料）[12/8-12/22着迄] チョコレート 横浜 バニラビーンズ | チョコサンド チョコ クッキー 洋菓子 お菓子 高級 おしゃれ 福袋 個包装 詰め合わせ お取り寄せ スイーツ 誕生日 祝い お礼 プレゼント 手土産 パーティー",
+   "price": 4490,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjsx9.ej4eff37.g00pjsx9.ej4egeee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fchptc-best-rg%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/03608264/set/bestset/500dai_tp10.jpg?_ex=200x200",
+   "shop": "横浜チョコレートのバニラビーンズ",
+   "review_avg": 4.71,
+   "review_count": 1633
+  },
+  {
+   "rank": 7,
+   "code": "lindt-chocolate:10002075",
+   "name": "【送料込】リンツ ホリデーラッキーバッグ 2026 10,000円",
+   "price": 10000,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjg9.ej4efe06.g00sjjg9.ej4egb39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9701508%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702572-4_2.jpg?_ex=200x200",
+   "shop": "リンツ チョコレート 楽天市場店",
+   "review_avg": 4.79,
+   "review_count": 39
+  },
+  {
+   "rank": 8,
+   "code": "muraikashiho:10000076",
+   "name": "★楽天スーパーセール半額★※日付指定不可※12初旬～1月下旬出荷の予約商品加賀野菜★の無添加スイートポテト★五郎島金時100%★和のスイーツ★訳あり※「箱なし」の簡易包装加賀の芋菓子スイーツ 和菓子 洋菓子 ss2612",
+   "price": 1490,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qlq29.ej4ef852.g00qlq29.ej4ege1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmuraikashiho%2Fkh%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/muraikashiho/cabinet/goroujima/imgrc0082276616.jpg?_ex=200x200",
+   "shop": "加賀彩",
+   "review_avg": 4.73,
+   "review_count": 4454
+  },
+  {
+   "rank": 9,
+   "code": "bokunotamatebakoyafish:10002852",
+   "name": "【期間限定 半額 50%OFF】 割れチョコ 訳あり チョコレート 「是非食べ比べて見てください★★★★ 絶対後悔させない!27種類より2個 選べる割れチョコ (通常200g×2袋／ハイカカオ2種は1袋170g)」 送料無料 [ チョコ スイーツ ] 楽天スーパーSALE",
+   "price": 1999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00svnu9.ej4ef10d.g00svnu9.ej4eg7c8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokunotamatebakoyafish%2Fhonki-mode455-2%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokunotamatebakoyafish/cabinet/event/1204/honki-mode455-2.jpg?_ex=200x200",
+   "shop": "大浜スイーツアカデミー",
+   "review_avg": 4.43,
+   "review_count": 4197
+  },
+  {
+   "rank": 10,
+   "code": "sucreyshop:10000540",
+   "name": "400円オフクーポンが使える！お菓子 ギフト【送料無料 楽天限定バトラーセレクション20個入〜プレシャス〜 】 バターバトラー 詰め合わせ 個包装 フィナンシェ 焼き菓子 洋菓子 プレゼント お土産",
+   "price": 3240,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tq9a9.ej4efc7f.g00tq9a9.ej4egae6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Fbb09204%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sucreyshop/cabinet/bb/imgrc0129860075.jpg?_ex=200x200",
+   "shop": "シュクレイ楽天市場店",
+   "review_avg": 4.76,
+   "review_count": 46
+  },
+  {
+   "rank": 11,
+   "code": "kaisenshop:10015621",
+   "name": "《1粒67円以下！》リンツ リンドール 8種48粒セット 詰め合わせ アソート チョコ チョコレート リンツチョコ リンドールチョコ lindt 大容量 小分け ギフト プチギフト バレンタイン ホワイトデー ［メール便］[並行輸入品]【送料無料】【3～4営業日以内に出荷】[L][ch92]",
+   "price": 3180,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvx29.ej4ef8b2.g00qvx29.ej4eg43c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaisenshop%2F35722-1%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaisenshop/cabinet/sweets/sweets2/43992-1.jpg?_ex=200x200",
+   "shop": "旨い食材お取り寄せ めしや",
+   "review_avg": 4.65,
+   "review_count": 324
+  },
+  {
+   "rank": 12,
+   "code": "lindt-chocolate:10002111",
+   "name": "≪クーポンご利用で50％OFF≫リンツ クリアランスバッグ 500g",
+   "price": 7200,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjg9.ej4efe06.g00sjjg9.ej4egb39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2Fclearance_l%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9701731_2611_1r.jpg?_ex=200x200",
+   "shop": "リンツ チョコレート 楽天市場店",
+   "review_avg": 4.53,
+   "review_count": 1157
+  },
+  {
+   "rank": 13,
+   "code": "yokumoku:10000435",
+   "name": "【エントリーポイント10倍】【送料無料】【公式】ヨックモック サンク デリス 5種40個入 お歳暮 クリスマス 冬ギフト お年賀 詰め合わせ プレゼント スイーツ ギフト プチギフト クッキー 退職 洋菓子 お菓子 焼き菓子 手土産 個包装 お取り寄せ お礼 お祝い",
+   "price": 3672,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx69.ej4efa50.g00rvx69.ej4egab1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011309010%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/aw/10345986/delices40_26aw_p10.jpg?_ex=200x200",
+   "shop": "ヨックモック　楽天市場店",
+   "review_avg": 4.71,
+   "review_count": 2713
+  },
+  {
+   "rank": 14,
+   "code": "deandeluca:10000798",
+   "name": "ディーンアンドデルーカ ウィンタークッキー缶 DEAN&DELUCA 人気 クッキー 焼き菓子 洋菓子 おうち時間 ギフト プレゼント 手土産 御礼 母の日 ホリデー",
+   "price": 3780,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti289.ej4efa4d.g00ti289.ej4egccb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdeandeluca%2F4580379239523%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/deandeluca/cabinet/event/wintergift2026/4580379239523_wg.jpg?_ex=200x200",
+   "shop": "DEAN ＆ DELUCA 公式",
+   "review_avg": 4.53,
+   "review_count": 101
+  },
+  {
+   "rank": 15,
+   "code": "lindt-chocolate:10002122",
+   "name": "≪クーポンご利用で50％OFF≫リンツ チョコウェイファー クリアランスバッグ 24個入 ミルク【送料込】",
+   "price": 6000,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjg9.ej4efe06.g00sjjg9.ej4egb39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2Fwafer_clearance%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9701767_2611_1r.jpg?_ex=200x200",
+   "shop": "リンツ チョコレート 楽天市場店",
+   "review_avg": 4.63,
+   "review_count": 311
+  },
+  {
+   "rank": 16,
+   "code": "shizennoyakata:10007292",
+   "name": "≪4日20時〜800円OFF★まとめ買いクーポン≫ナッツ ミックスナッツ エコパッケージ 無塩/有塩 無添加 ラッキーミックスナッツ アーモンド 素焼き 4種 3種 600g 送料無料 くるみ カシューナッツ マカダミアナッツ",
+   "price": 1649,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pvla9.ej4efd57.g00pvla9.ej4egc14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2Fmixnutsofaphantom-spsale%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shizennoyakata/cabinet/item_img/saleitem/imgrc0127851511.jpg?_ex=200x200",
+   "shop": "美味しさは元気の源 【自然の館】",
+   "review_avg": 4.59,
+   "review_count": 34089
+  },
+  {
+   "rank": 17,
+   "code": "cerestshop:10008088",
+   "name": "選べるリンツ リンドール 大容量セット！オリジナルセット 個包装 詰め合わせ 450g【送料無料】 [メール便］[並行輸入品]【3～4営業日以内に出荷】[L][ch92]",
+   "price": 2890,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sl9e9.ej4ef19f.g00sl9e9.ej4eg1e3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F35613-1%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/40348-1-2610a.jpg?_ex=200x200",
+   "shop": "セレスト（cerest）",
+   "review_avg": 4.76,
+   "review_count": 8473
+  },
+  {
+   "rank": 18,
+   "code": "inageya320:10019244",
+   "name": "【5,160円→2,992円 +エントリーでP5倍 】 【42%OFF SALE】 お歳暮 早割 クーポン 冬ギフト スイーツ 洋菓子 お菓子 常温 京都ラ・バンヴェント プリン＆焼菓子詰合せ 型番:LBD-45B 御歳暮 歳暮 2026 送料無料 冬 贈答用 詰め合わせ お取り寄せ お歳暮ギフト 人気",
+   "price": 2992,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00sx1c9.ej4efc2d.g00sx1c9.ej4ege48/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F0133-9117%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/inageya320/cabinet/26winter_item/p5_haya/80439_p5_haya.jpg?_ex=200x200",
+   "shop": "いなげや楽天市場店",
+   "review_avg": 4.47,
+   "review_count": 517
+  },
+  {
+   "rank": 19,
+   "code": "henri-charpentier:10001741",
+   "name": "【ポイント10倍】＼2026年 楽天市場 販売実績 4,000個突破！／お歳暮 クリスマス スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 詰め合わせ 手土産 お祝い お返し 内祝い 退職 高級【季節限定】HYM-30N3 モンブラン・スペシャリテ・アソート　S 〈お届けは12/31まで〉",
+   "price": 3240,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfx9.ej4ef782.g00qsfx9.ej4eg57a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F772465%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/campaign2026/p-thumbnail-26/imgrc0148548578.jpg?_ex=200x200",
+   "shop": "アンリ・シャルパンティエ",
+   "review_avg": 4.72,
+   "review_count": 1145
+  },
+  {
+   "rank": 20,
+   "code": "nuthyougo:10000672",
+   "name": "ミックスナッツ 1kg 送料無料 素焼きミックスナッツ 大人気3種類素焼きナッツ プレミアム ミックスナッツ 素焼きアーモンド 素焼きカシューナッツ 生くるみ 自然 ナッツ おつまみ おやつ『無添加・無塩・植物油不使用』",
+   "price": 1899,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00trts9.ej4efb00.g00trts9.ej4eg66a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnuthyougo%2Fitem610%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item610.jpg?_ex=200x200",
+   "shop": "NUT HYOUGO 商店",
+   "review_avg": 4.55,
+   "review_count": 2869
+  },
+  {
+   "rank": 21,
+   "code": "yokumoku:10000487",
+   "name": "【エントリーポイント10倍】【送料無料】【公式】ヨックモック ホリデー シーズン アソート 6種50個入 お歳暮 クリスマス 冬ギフト お年賀 詰め合わせ プレゼント スイーツ ギフト プチギフト クッキー 退職 洋菓子 お菓子 焼き菓子 手土産 個包装 お取り寄せ",
+   "price": 5400,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx69.ej4efa50.g00rvx69.ej4egab1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011310020%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/seasonal/10475741/holiday26_50_p10.jpg?_ex=200x200",
+   "shop": "ヨックモック　楽天市場店",
+   "review_avg": 4.75,
+   "review_count": 1188
+  },
+  {
+   "rank": 22,
+   "code": "sonoshokuan:10000356",
+   "name": "今夜23:59まで楽天カードでP5倍以上！半額クーポンで3,980円⇒送料無料1,990円！無添加＆素焼きミックスナッツ大容量たっぷり900g食べ放題♪【P半】",
+   "price": 3980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0et9.ej4ef9bf.g00u0et9.ej4eg5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsonoshokuan%2F900011%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sonoshokuan/cabinet/item/nuts/imgrc0099349006.jpg?_ex=200x200",
+   "shop": "祖の食庵",
+   "review_avg": 4.7,
+   "review_count": 756
+  },
+  {
+   "rank": 23,
+   "code": "shiseido-parlour:10000382",
+   "name": "お歳暮 お菓子 ギフト 【公式】東京 銀座 資生堂パーラー 資生堂パーラー 冬の菓子詰め合わせ DJ30 数量 限定 チョコ ラングドシャ クッキー サブレ 5種30個 個包装 詰め合わせ スイーツ ギフト お歳暮2026 クリスマス お年賀 寒中見舞 内祝い 東京土産 今年31,000個販売",
+   "price": 3240,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rbf69.ej4efeda.g00rbf69.ej4ega09/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshiseido-parlour%2F75551_2018%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shiseido-parlour/cabinet/gift/05658582/75551_2609_thum.jpg?_ex=200x200",
+   "shop": "資生堂パーラー",
+   "review_avg": 4.77,
+   "review_count": 266
+  },
+  {
+   "rank": 24,
+   "code": "bellevie-harima:10145094",
+   "name": "お歳暮 冬ギフト スイーツ 内祝い お菓子 大容量 個包装 焼き菓子 ザ・スウィーツ キャラメルサンドクッキー(20個) RSCS20 （包装済、のしは外のし）/ 結婚内祝い 新築祝い 快気祝い 退職 会社 大人数 3000円台 挨拶 人気 gws 送料無料 お返し",
+   "price": 3240,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q99.ej4ef974.g00q1q99.ej4egdba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fthe-003%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1204/gift2/the-003_s1.jpg?_ex=200x200",
+   "shop": "ソムリエ＠ギフト",
+   "review_avg": 4.67,
+   "review_count": 745
+  },
+  {
+   "rank": 25,
+   "code": "uha-mikakuto:10000808",
+   "name": "【送料無料】UHA味覚糖年末特大福袋2026",
+   "price": 16200,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t8jv9.ej4efb3b.g00t8jv9.ej4ege0f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fuha-mikakuto%2Ffukubukuro%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/uha-mikakuto/cabinet/item_img/spsale/fukubukuro.jpg?_ex=200x200",
+   "shop": "UHA味覚糖 公式 楽天市場店",
+   "review_avg": 4.54,
+   "review_count": 718
+  },
+  {
+   "rank": 26,
+   "code": "calinuts:10000078",
+   "name": "3種 ミックスナッツ 1kg / 850g / 無添加 産地直輸入 くるみ アーモンド カシューナッツ 無塩 添加物不使用 植物油不使用",
+   "price": 1650,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00s4zr9.ej4efdcb.g00s4zr9.ej4ege18/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2Fn-1g-010%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/3mx850g/260928-3mx-main-4.jpg?_ex=200x200",
+   "shop": "calinuts",
+   "review_avg": 4.61,
+   "review_count": 48550
+  },
+  {
+   "rank": 27,
+   "code": "sagaeya-bonchi:10000145",
+   "name": "【スーパーSALE限定 】選べるさがえ屋おすすめセット お煎餅 やみつきしみかりせん 国産米 煎餅工房さがえ屋",
+   "price": 3980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00td059.ej4eff53.g00td059.ej4eg4d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagaeya-bonchi%2Fssset2%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sagaeya-bonchi/cabinet/pg/09753699/14261905/00001.jpg?_ex=200x200",
+   "shop": "煎餅工房さがえ屋",
+   "review_avg": 4.88,
+   "review_count": 16
+  },
+  {
+   "rank": 28,
+   "code": "konomimi:10000112",
+   "name": "【7,730円相当→3,980円！ 9,110円相当→4,980円！】このみみ12月 福袋 ♪　【＊12月25日以降の発送指定不可】毎月恒例！ナッツ山盛り♪このみみ福袋",
+   "price": 3980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tnco9.ej4ef21f.g00tnco9.ej4eg3af/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonomimi%2F580%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/konomimi/cabinet/07735845/14311149/happy202612-00.jpg?_ex=200x200",
+   "shop": "ナッツクリエイト　このみみ",
+   "review_avg": 4.68,
+   "review_count": 3593
+  },
+  {
+   "rank": 29,
+   "code": "yokumoku:10000905",
+   "name": "【エントリーポイント10倍】【送料無料】【公式】ヨックモック シス デリス 6種50個入 お歳暮 クリスマス 冬ギフト お年賀 詰め合わせ プレゼント スイーツ ギフト プチギフト クッキー 退職 洋菓子 お菓子 焼き菓子 手土産 個包装 お取り寄せ お礼 お祝い",
+   "price": 4860,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rvx69.ej4efa50.g00rvx69.ej4egab1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011309120%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/aw/10345986/delices50_26aw_p10.jpg?_ex=200x200",
+   "shop": "ヨックモック　楽天市場店",
+   "review_avg": 4.8,
+   "review_count": 193
+  },
+  {
+   "rank": 30,
+   "code": "calinuts:10000020",
+   "name": "アーモンド 1kg USエクストラNo.1等級 【楽天グルメ大賞アーモンド部門5年連続受賞】 素焼きアーモンド 送料無料 カリフォルニア産 産地直輸入 素焼き煎りたて 常備食 無塩 添加物不使用 植物油不使用",
+   "price": 2090,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00s4zr9.ej4efdcb.g00s4zr9.ej4ege18/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2Fn-1k-001%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/ad-1kg/20260305-ad-1kg-r.jpg?_ex=200x200",
+   "shop": "calinuts",
+   "review_avg": 4.57,
+   "review_count": 54527
+  }
+ ]
+}
