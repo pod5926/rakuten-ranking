@@ -1,0 +1,340 @@
+{
+ "genre": {
+  "slug": "all",
+  "id": 0,
+  "name": "総合"
+ },
+ "date": "2026-12-22",
+ "items": [
+  {
+   "rank": 1,
+   "code": "kouragumi:10000367",
+   "name": "値上げ間近★お急ぎ下さい！3箱で1箱タダ★5,400円OFFクーポンで総重量2.4kg送料無料10,800円！楽天年間ランキング5年連続1位！お刺身OK！カット生ずわい蟹600g/総重量800g かにカニ お歳暮 【P】 年内お届け間に合う！",
+   "price": 5400,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0135635784.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.36,
+   "review_count": 22296
+  },
+  {
+   "rank": 2,
+   "code": "masuyone:10000016",
+   "name": "本日P6倍★終了間近★お急ぎください！Wクーポンで8760円〜送料無料＼最大P15倍＆値上げ前に／ ＼2026年一番売れたカニ／ 選べる カニ 福袋 最大3kg メガ盛元祖カット済生本ずわい蟹 生棒ポーション カニ足3kg カニ刺し むき身 ズワイガニ カニしゃぶ お歳暮 御年賀 ギフト",
+   "price": 14960,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pmn59.ej4ef238.g00pmn59.ej4ega28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasuyone%2F130007%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/masuyone/cabinet/event/kago/imgrc0126936719.jpg?_ex=200x200",
+   "shop": "越前かに問屋「ますよね」",
+   "review_avg": 4.32,
+   "review_count": 46965
+  },
+  {
+   "rank": 3,
+   "code": "sorekani:10000055",
+   "name": "＼最大200円OFFクーポン配布中／【 プレミアム ズワイガニ 太脚棒肉のみ100% 500g〜3kg 】 カニ フルポーション 刺身OK 本ズワイガニ ずわいがに 蟹しゃぶ かに むき身 生食用 それカニ 生食可 冷凍 海鮮ギフト お歳暮熨斗 ＼締切内のご注文で2026年12月31日までにお届け／",
+   "price": 5780,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u36z9.ej4ef0f0.g00u36z9.ej4eg20b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsorekani%2Fitem-04-3%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sorekani/cabinet/sale/261215/sk043rmbg5580.jpg?_ex=200x200",
+   "shop": "それでもカニを喰らう。",
+   "review_avg": 4.51,
+   "review_count": 1007
+  },
+  {
+   "rank": 4,
+   "code": "yamagoiida:10000077",
+   "name": "【25日正午まで今年最後の半額！小サイズ1kg ：2,490円～】〈無塩〉 骨取りさば 北欧産 訳あり （選べる1kg・2kg）｜骨なし 骨抜き 鯖 天然 ノルウェー産 イギリス産 冷凍 ストック 業務用 食品 離乳食 お弁当 プロテイン DHA EPA 一部地域除き 送料無料　常備食",
+   "price": 3490,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tqd59.ej4efe43.g00tqd59.ej4egf94/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000077%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamagoiida/cabinet/08906716/09064251/img_2026_08_001_50.jpg?_ex=200x200",
+   "shop": "骨取り魚の飯田商店",
+   "review_avg": 4.78,
+   "review_count": 39718
+  },
+  {
+   "rank": 5,
+   "code": "yamagoiida:10000148",
+   "name": "【25日正午まで今年最後の半額！1kg：3,990円～】〈無塩〉骨取り銀さけ 訳あり 鮭（選べる1kg・2kg）｜骨取り鮭 骨なし チリ産 養殖 鮭 さけ サケ 銀鮭 厚切り 切身 冷凍 ストック 業務用 食品 離乳食 お弁当 アスタキサンチン 一部地域除き 送料無料",
+   "price": 3990,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tqd59.ej4efe43.g00tqd59.ej4egf94/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000120%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamagoiida/cabinet/12604244/13204764/13204768/ginsake_thum002.jpg?_ex=200x200",
+   "shop": "骨取り魚の飯田商店",
+   "review_avg": 4.81,
+   "review_count": 8737
+  },
+  {
+   "rank": 6,
+   "code": "netbaby:10028506",
+   "name": "【1種類を選べる】マミーポコパンツ 大きめで長〜く使える オムツ M L BIG(3個)【マミーポコパンツ】",
+   "price": 5577,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd49.ej4ef208.g00pzd49.ej4eg31f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F404272%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/272/404272.jpg?_ex=200x200",
+   "shop": "楽天24 ベビー館",
+   "review_avg": 4.78,
+   "review_count": 9139
+  },
+  {
+   "rank": 7,
+   "code": "zoff:10004562",
+   "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+   "price": 6600,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh9.ej4ef665.g00s2yh9.ej4eg83e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/zoff/cabinet/mail/2027fuku_1006.jpg?_ex=200x200",
+   "shop": "Zoff （ゾフ）　楽天市場店",
+   "review_avg": 4.31,
+   "review_count": 1176
+  },
+  {
+   "rank": 8,
+   "code": "lifedrinkcompany:10000022",
+   "name": "【SALE2,370円〜※12/26 10:59まで】炭酸水 500ml 48本 (24本×2ケース) 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK ZAO SODA",
+   "price": 2370,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn49.ej4ef7dc.g00tkn49.ej4egfd1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14396868/ume48_1219.jpg?_ex=200x200",
+   "shop": "LIFEDRINKオンラインストア",
+   "review_avg": 4.65,
+   "review_count": 18799
+  },
+  {
+   "rank": 9,
+   "code": "kanidokoro:10002273",
+   "name": "【ポイント最大8倍！】超得クーポン有ッ★【かに福袋】最大13,600円以上お得♪ 生・ボイル・タラバガニから選べるカニしゃぶ 剥き身 生ずわい蟹 ボイルかに 抽選 ガチャ くじ引き【12/20 23:59迄エントリー他で】",
+   "price": 8888,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0t9.ej4ef351.g00rf0t9.ej4egf2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F628%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/628/628_r-16thum_251203.jpg?_ex=200x200",
+   "shop": "海鮮かに処",
+   "review_avg": 4.37,
+   "review_count": 26654
+  },
+  {
+   "rank": 10,
+   "code": "attenir:10000252",
+   "name": "【ポイント5倍！12月19日20:00〜12月24日01:59】 スキンクリア クレンズ オイル 175mL / 大容量 350mL / 350mLつめかえ用 (4種) [クレンジング クレンジングオイル メイク落とし 毛穴 くすみ エイジングケア 洗顔 角質 角栓 詰め替え 毛穴クレンジング アテニア 公式]",
+   "price": 2200,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna69.ej4efac2.g00tna69.ej4egd48/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166013%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/cleansingoil_thumb_r.jpg?_ex=200x200",
+   "shop": "アテニア公式ショップ　楽天市場店",
+   "review_avg": 4.8,
+   "review_count": 51309
+  },
+  {
+   "rank": 11,
+   "code": "netbaby:10035957",
+   "name": "【1種類を選べる】メリーズ エアスルー パンツ 梱販販売用(3袋入×1箱)【メリーズ】[おむつ オムツ 紙おむつ 紙オムツ さらさらエアスルー]",
+   "price": 6460,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd49.ej4ef208.g00pzd49.ej4eg31f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F404758%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/758/404758.jpg?_ex=200x200",
+   "shop": "楽天24 ベビー館",
+   "review_avg": 4.82,
+   "review_count": 4207
+  },
+  {
+   "rank": 12,
+   "code": "darkangel:10034443",
+   "name": "【特別価格:3,980円→1,999円！】【楽天一位】デニム風ニット パンツ ワイドパンツ レディース 裏起毛 秋冬 ストレッチ ズボン 美脚 ゆったり スウェット 通勤 きれいめ 大きいサイズ 体型カバー 選べる丈 ピンタック 元祖裏起毛y_bag",
+   "price": 1999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qj9.ej4efd1e.g00q8qj9.ej4eg07b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2010-2536%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/14326421/2536-main-261217.jpg?_ex=200x200",
+   "shop": "Dark Angel （ダークエンジェル）",
+   "review_avg": 4.13,
+   "review_count": 52882
+  },
+  {
+   "rank": 13,
+   "code": "tential:10000330",
+   "name": "【TENTIAL 公式】リカバリーウェア BAKUNE スウェット パジャマ メンズ レディース 疲労回復パジャマ バクネ トップス ボトムス 上下セット 長袖 男性 女性 テンシャル バクネ ルームウェア冬 部屋着 健康 プレゼント ギフト 一般医療機器 血行促進 ばくね クリスマス",
+   "price": 13420,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00thbm9.ej4efd13.g00thbm9.ej4eg8f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftential%2Fbakune-sweat-m_25fw%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/13757035/imgrc0142353720.jpg?_ex=200x200",
+   "shop": "TENTIAL",
+   "review_avg": 4.57,
+   "review_count": 3434
+  },
+  {
+   "rank": 14,
+   "code": "pricon:10003151",
+   "name": "コンタクトレンズ ワンデー コンタクト ｜ ワンデーアキュビュー オアシス 90枚パック 2箱セット 1日使い捨て コンタクト （コンタクト ワンデー / アキュビュー / オアシス / ジョンソン&ジョンソン / クリアレンズ 1day）",
+   "price": 14015,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvpk9.ej4ef232.g00qvpk9.ej4egded/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpricon%2Fk_jj_oa90z0_02_h%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pricon/cabinet/coupon/261119_dd_t_1750oa.jpg?_ex=200x200",
+   "shop": "アットレンズ",
+   "review_avg": 4.75,
+   "review_count": 950
+  },
+  {
+   "rank": 15,
+   "code": "book:21617106",
+   "name": "Nintendo Switch 2（日本語・国内専用）",
+   "price": 59979,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q0729.ej4ef0f3.g00q0729.ej4eg994/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18210481%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3024/4902370553024_1_3.jpg?_ex=200x200",
+   "shop": "楽天ブックス",
+   "review_avg": 4.72,
+   "review_count": 607
+  },
+  {
+   "rank": 16,
+   "code": "teamo:10001200",
+   "name": "コンタクトレンズ ワンデー ティアモ 30枚入 90枚入 【2箱4箱】 選べる含水率 近視 遠視 TeAmo CLEAR 1DAY 低含水 高含水 ティアモ クリア ワンデー まとめ買い 1箱30枚 1箱90枚 ソフトコンタクト 近視用 遠視用 1日使い捨て 1day 度あり UVカット 送料無料 【最安値に挑戦】",
+   "price": 1986,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00ram09.ej4efe75.g00ram09.ej4eg99d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fteamo%2Fpure_clear_1%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/teamo/cabinet/2026/clear/2612/1day_clear2box_tm.jpg?_ex=200x200",
+   "shop": "コンタクトレンズのTeAmo",
+   "review_avg": 4.56,
+   "review_count": 15402
+  },
+  {
+   "rank": 17,
+   "code": "yayoi-cosme:10014729",
+   "name": "＼超トクで P20%還元確定+10%OFF／【全3種】【資生堂認定ショップ】エリクシール シュペリエル レチノパワー リンクルクリーム ba【L 22g・S 15g・L つけかえ用 (レフィル) 22g】【医薬部外品】 [ELIXIR レチノール シワ改善 詰め替え 目もと 口もと]",
+   "price": 6600,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3li9.ej4ef011.g00t3li9.ej4eg7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F21468-m%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/07249059/imgrc0115725394.jpg?_ex=200x200",
+   "shop": "コスメティック　やよい",
+   "review_avg": 4.7,
+   "review_count": 3672
+  },
+  {
+   "rank": 18,
+   "code": "netbaby:10028658",
+   "name": "【1種類を選べる】パンパース オムツ さらさらケア パンツ(1セット)【パンパース】[さらさらケア]",
+   "price": 4950,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd49.ej4ef208.g00pzd49.ej4eg31f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F404313%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/313/404313.jpg?_ex=200x200",
+   "shop": "楽天24 ベビー館",
+   "review_avg": 4.82,
+   "review_count": 9447
+  },
+  {
+   "rank": 19,
+   "code": "kouragumi:10001520",
+   "name": "相場高騰★値上げ前に！お試し送料無料2,490円～ 骨取りサバ切身 1kg 無塩or有塩が選べる♪骨とり 骨なし 鯖 さば 冷凍食品 お中元 ギフト 【P】",
+   "price": 2490,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F201175%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997850.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.5,
+   "review_count": 21364
+  },
+  {
+   "rank": 20,
+   "code": "red-jpn:10000027",
+   "name": "【ポイント10倍 21日10:00〜25日23:59】【大泉洋さんCM公開中】リカバリーウェア ReD ぐっすりパジャマ 上下セット 男女兼用 メンズ レディース 長袖プルオーバー 冬 血行促進 疲労回復 リカバリーパジャマ 誕生日 クリスマス プレゼント ギフト 一般医療機器",
+   "price": 7700,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00upg49.ej4efdb7.g00upg49.ej4eg9ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fred-jpn%2F1718520101%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/red-jpn/cabinet/item/thumb/p10/1718520101.jpg?_ex=200x200",
+   "shop": "ReD公式オンラインストア",
+   "review_avg": 4.53,
+   "review_count": 4912
+  },
+  {
+   "rank": 21,
+   "code": "kouragumi:10000207",
+   "name": "店長大暴走★送料無料4,999円！北海道産の【訳あり】割れ/不揃い/小サイズ 生ほたて貝柱どっさり1kg 帆立 ホタテ ほたて【P】",
+   "price": 4999,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F200240%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997855.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.55,
+   "review_count": 15467
+  },
+  {
+   "rank": 22,
+   "code": "book:21931441",
+   "name": "リズム天国 ミラクルスターズ",
+   "price": 5762,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00q0729.ej4ef0f3.g00q0729.ej4eg994/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18600497%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4298/4902370554298.jpg?_ex=200x200",
+   "shop": "楽天ブックス",
+   "review_avg": 4.85,
+   "review_count": 121
+  },
+  {
+   "rank": 23,
+   "code": "netbaby:10027922",
+   "name": "【1種類を選べる】グーン ぐんぐん吸収パンツ ディズニー・プリンセス おむつ(3個)【mmw】【グーン(GOO.N)】[オムツ 紙おむつ 紙オムツ]",
+   "price": 4755,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd49.ej4ef208.g00pzd49.ej4eg31f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F404196%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/196/404196.jpg?_ex=200x200",
+   "shop": "楽天24 ベビー館",
+   "review_avg": 4.68,
+   "review_count": 7237
+  },
+  {
+   "rank": 24,
+   "code": "pricon:10000128",
+   "name": "コンタクトレンズ ワンデー コンタクト ｜ ワンデーアキュビュー モイスト 90枚パック 2箱セット 1日使い捨て コンタクトレンズ （コンタクト ワンデー / ジョンソン&ジョンソン / 1day）",
+   "price": 12905,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvpk9.ej4ef232.g00qvpk9.ej4egded/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpricon%2Fc-1dayms90-2p%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pricon/cabinet/coupon/261117_dd_t_1100mo.jpg?_ex=200x200",
+   "shop": "アットレンズ",
+   "review_avg": 4.66,
+   "review_count": 8231
+  },
+  {
+   "rank": 25,
+   "code": "33taiyo:10000020",
+   "name": "【期間限定10％OFFクーポン！12/19(土)10:00〜+30日間トライアル】 ヒツジのいらない枕 枕 枕カバー 付ギフト クリスマス プレゼント 実用的 健康グッズ 誕生日 ギフト 洗える 通気性 寝用枕 うつぶせ寝 横向き まくら 人気 男性 女性 クリスマスお届けまだ 間に合う",
+   "price": 15800,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tnhl9.ej4ef611.g00tnhl9.ej4egd16/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F33taiyo%2Fhitsuji%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/33taiyo/cabinet/campaign/sale_daiichi/261219/imgrc0136186082.jpg?_ex=200x200",
+   "shop": "ヒツジのいらない枕公式睡眠研究所",
+   "review_avg": 4.51,
+   "review_count": 8046
+  },
+  {
+   "rank": 26,
+   "code": "kouragumi:10001906",
+   "name": "終了前に★半額クーポンで9,980円⇒送料無料4,990円！更に2個で55%OFFクーポン有！お刺身OK！生ずわいがに プレミアム太脚 ポーション500g ギフト プレゼント 【P半】",
+   "price": 9980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00r77t9.ej4ef5e4.g00r77t9.ej4eg557/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F111206%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0128856705.jpg?_ex=200x200",
+   "shop": "越前かに職人甲羅組（DENSHOKU）",
+   "review_avg": 4.38,
+   "review_count": 72
+  },
+  {
+   "rank": 27,
+   "code": "irisplaza-r:10170526",
+   "name": "【令和8年産100％使用】白米 無洗米 和の輝き ブレンド米 10kg (5kg×2袋) 15kg (5kg×3袋) 密封新鮮パック 脱酸素剤入り 米 お米 国産 10キロ 15キロ 低温製法米 送料無料 アイリスオーヤマ",
+   "price": 4480,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3zt9.ej4efb71.g00t3zt9.ej4eg3c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F113800%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13743939/113800_00.jpg?_ex=200x200",
+   "shop": "アイリスオーヤマ公式 楽天市場店",
+   "review_avg": 4.72,
+   "review_count": 10458
+  },
+  {
+   "rank": 28,
+   "code": "vesync:10000022",
+   "name": "【3,000円OFFクーポン】COSORI DCモーター搭載 ノンフライヤー 6L 大容量 95%オイルカット 最高230℃まで 360°熱風循環 ヘルシー トレーニング 体重管理 大人数向け 家庭用 パーティー 特典レシピ本付き TurboBlaze CAF-DC601 ブラック[メーカー保証2年]",
+   "price": 19980,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8eb9.ej4ef6d8.g00u8eb9.ej4eg4c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvesync%2Fkaapafcsnjp0106y%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vesync/cabinet/09152443/10953403/imgrc0092746154.jpg?_ex=200x200",
+   "shop": "Vesync公式　楽天市場店",
+   "review_avg": 4.73,
+   "review_count": 1046
+  },
+  {
+   "rank": 29,
+   "code": "brita:10000161",
+   "name": "【公式・正規品】 ポット型浄水器用カートリッジ マクストラプロ ピュアパフォーマンス 8個セット | 日本仕様 浄水カートリッジ 浄水ポット マ 日本仕様 ブリタカートリッジ brita maxtra アウトレット PFAS (PFOS/PFOA) 除去",
+   "price": 8630,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbsu9.ej4efc67.g00tbsu9.ej4ega23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fmaxtraplus-8%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brita/cabinet/thum/thumb_01/maxtraplus-8.jpg?_ex=200x200",
+   "shop": "浄水器のブリタ公式 楽天市場店",
+   "review_avg": 4.78,
+   "review_count": 27685
+  },
+  {
+   "rank": 30,
+   "code": "netbaby:10037814",
+   "name": "【1種類を選べる】ムーニーマン パンツ 男女 L・BIGサイズ 大容量(4袋セット)【ムーニーマン】",
+   "price": 9196,
+   "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd49.ej4ef208.g00pzd49.ej4eg31f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F404937%2F&rafcid=wsc_i_ra_3dcfc338-063d-4d85-89ba-1a3a3cd449a7",
+   "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/937/404937.jpg?_ex=200x200",
+   "shop": "楽天24 ベビー館",
+   "review_avg": 4.73,
+   "review_count": 1591
+  }
+ ]
+}
